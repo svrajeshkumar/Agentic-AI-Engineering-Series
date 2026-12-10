@@ -1,6 +1,6 @@
 # AI Engineering తెలుగు 🤖
 
-Code for the **AI Engineering తెలుగు** YouTube series by **Rajesh_CodeHub**: hands-on AI engineering in simple Telugu, one real project per episode.
+Code for the **AI Engineering తెలుగు** YouTube series by **CodeAndAgentsLab**: hands-on AI engineering in simple Telugu, one real project per episode.
 
 📺 **YouTube playlist:** [[PLAYLIST LINK]](https://www.youtube.com/@CodeAndAgentsLab)
 
