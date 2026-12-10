@@ -2,7 +2,7 @@
 
 Code for the **AI Engineering తెలుగు** YouTube series by **Rajesh_CodeHub**: hands-on AI engineering in simple Telugu, one real project per episode.
 
-📺 **YouTube playlist:** [PLAYLIST LINK]
+📺 **YouTube playlist:** [[PLAYLIST LINK]](https://www.youtube.com/@CodeAndAgentsLab)
 
 ---
 
@@ -88,4 +88,4 @@ MIT. Use it, learn from it, build on it. (Add a `LICENSE` file if you publish th
 
 ---
 
-🔔 **Subscribe to [Rajesh_CodeHub](https://www.youtube.com/@[CHANNEL HANDLE]) for AI engineering in Telugu.**
+🔔 **Subscribe to https://www.youtube.com/@CodeAndAgentsLab for AI engineering in Telugu.**
